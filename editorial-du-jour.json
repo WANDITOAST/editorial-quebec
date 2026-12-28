@@ -1,25 +1,20 @@
 {
-  "date": "2026-12-26",
-  "title": "Deux brèches, une même question de confiance",
+  "date": "2026-12-27",
+  "title": "Gagner sans briller, c’est quand même gagner",
   "paragraphs": [
-    "Ce 26 décembre, les nouvelles du jour parlent moins de célébrations que de données. D’un côté, Rogers signale un incident de cybersécurité concernant des données au Nouveau-Brunswick, susceptible d’affecter certains de ses clients des services Internet et de télévision. De l’autre, des pirates informatiques ont accédé aux données des clients de HelloFresh, cette multinationale connue pour ses repas à cuisiner. Deux entreprises, deux secteurs, un même malaise.",
-    "Le vocabulaire mérite qu’on s’y arrête. Chez Rogers, on parle d’un incident détecté et de clients « susceptibles » d’être affectés : le conditionnel laisse toute la place à l’incertitude. Chez HelloFresh, le titre est plus direct : des pirates ont accédé aux données des clients. Entre le possible et le fait accompli, il y a exactement l’espace où la confiance se perd. Les gens ne demandent pas seulement ce qui s’est passé; ils veulent savoir s’ils sont concernés, eux.",
-    "C’est là le vrai problème de ces annonces. Derrière un abonnement, il y a une relation de confiance : on choisit un fournisseur, on lui ouvre une porte sur son quotidien. Quand une entreprise annonce un incident sans que l’on sache encore, à la lecture de ces seuls titres, qui est touché ni quelles données sont en jeu, elle demande à ses clients de rester calmes avec très peu d’éléments pour le faire.",
-    "Il ne s’agit pas de crier au scandale avant de connaître les faits. Un incident détecté n’est pas automatiquement une catastrophe, et l’accès de pirates à des données ne dit pas encore, à lui seul, ce qui en sera fait. Mais cette prudence ne peut pas devenir un prétexte pour en dire le moins possible. La transparence n’attend pas que tout soit réglé : elle commence par nommer clairement ce qu’on sait, ce qu’on ignore et ce qu’on cherche encore.",
-    "Les entreprises aiment parler de confiance quand elles vendent un service. C’est dans des journées comme celle-ci qu’elle se vérifie. Rogers devra dire, pour les données au Nouveau-Brunswick, si l’incertitude se dissipe ou se confirme. HelloFresh devra expliquer à ses clients ce que signifie cet accès à leurs données. Dans les deux cas, les formules vagues coûteront plus cher qu’une mauvaise nouvelle assumée franchement.",
-    "Au fond, ces deux nouvelles racontent la même histoire : nos vies passent par des écrans, des abonnements et des services qui promettent de nous simplifier l’existence. Cette commodité a un prix, et il ne se paie pas seulement en dollars. Il se paie en vigilance. Encore faut-il que ceux qui détiennent nos données fassent leur part, au lieu de nous laisser seuls devant le conditionnel."
+    "Il y a des victoires qui impressionnent, et d’autres qui rassurent simplement parce qu’elles sont là. Samedi soir, au Centre Bell, le Canadien a battu les Maple Leafs 3-2, sans connaître son meilleur match et en ayant besoin d’un bris d’égalité pour disposer de ses vieux rivaux. Ce n’était pas une soirée parfaite, et pourtant, au bout du compte, le résultat est du bon côté.",
+    "C’est peut-être pour ça que ce genre de match compte autant. Une équipe ne peut pas toujours dominer, imposer son rythme et donner l’impression que tout lui réussit. Il y a des soirs où le jeu est plus laborieux, où chaque avance semble fragile et où il faut aller chercher le but qui fait la différence. Gagner dans ces conditions-là n’a rien de spectaculaire, mais ce n’est pas rien non plus : cela demande de tenir jusqu’au bout malgré un rendement imparfait.",
+    "Le score de 3-2 raconte aussi cette tension. Un seul but sépare les deux équipes, et le bris d’égalité devient le moment où tout bascule. Avant ce but, le match peut encore pencher d’un bord comme de l’autre; après, il reste à protéger ce qui a été acquis. Dans une rivalité ancienne, ces fins serrées ont une saveur particulière.",
+    "Parce qu’il s’agit justement de vieux rivaux, le résultat dépasse un peu le simple fait de gagner un match. Battre les Maple Leafs, même sans briller, garde toujours une valeur symbolique pour les partisans du Canadien. On peut critiquer la manière, souligner que ce n’était pas le meilleur match de l’équipe et souhaiter plus de constance, mais la satisfaction demeure. Contre un adversaire comme celui-là, on prend la victoire comme elle vient.",
+    "Il faut quand même éviter de transformer un succès étroit en preuve que tout va bien. Le texte le dit clairement : le Canadien n’a pas connu son meilleur match. Cette réserve mérite d’être entendue. Une victoire peut masquer des faiblesses, surtout lorsqu’elle se joue par un seul but. La bonne lecture n’est donc ni de bouder le résultat ni de s’en contenter aveuglément, mais de reconnaître les deux réalités en même temps.",
+    "Au fond, c’est souvent ainsi que se construit une saison : pas seulement avec des soirées éclatantes, mais aussi avec des matchs gagnés de peine et de misère. Samedi soir, le Canadien a fait ce qu’il fallait pour disposer de ses vieux rivaux, 3-2, au Centre Bell. Ce n’était pas son meilleur match. C’est précisément ce qui rend cette victoire intéressante : elle rappelle qu’une équipe n’a pas toujours besoin d’être à son meilleur pour trouver le moyen de gagner."
   ],
   "sources": [
     {
-      "title": "Rogers signale un incident de cybersécurité concernant des données au N.-B.",
-      "link": "https://www.acadienouvelle.com/actualites/2026/12/26/rogers-signale-un-incident-de-cybersecurite-concernant-des-donnees-au-n-b/",
+      "title": "Le Canadien bat les Maple Leafs 3-2",
+      "link": "https://www.acadienouvelle.com/sports/2026/12/27/le-canadien-bat-les-maple-leafs-3-2/",
       "outlet": "L’Acadie Nouvelle"
-    },
-    {
-      "title": "Des pirates informatiques ont accédé aux données des clients de HelloFresh",
-      "link": "https://ici.radio-canada.ca/article/info/2309603/hellofresh-pirates-informatiques-acces-donnees-clients",
-      "outlet": "Radio-Canada"
     }
   ],
-  "written_at": 1798331928
+  "written_at": 1798418304
 }
